@@ -75,3 +75,4 @@
 ***
 ### `Visual Reference`
 <img src="https://github.com/cheshirekate8/skyrimINN/blob/main/frontend/src/images/schema.png">
+* `created_at` and `updated_at` are assumed on all tables.
