@@ -1,4 +1,3 @@
-***
 ### `Users`
 |   Column Name   | Data Type |        Details        |
 |:---------------:|:---------:|:---------------------:|
@@ -8,6 +7,8 @@
 | hashed_password |   string  |        not null       |
 |    created_at   | date/time |        not null       |
 |    updated_at   | date/time |        not null       |
+
+###
 ***
 ### Visual Reference
 <img src="https://github.com/cheshirekate8/skyrimINN/blob/main/frontend/src/images/schema.png">
