@@ -44,7 +44,7 @@ SkyrimInn, an Airbnb clone, is a websie to book stays at Inns across Skyrim.
     
 ## 7. Bonus Features
 * Skyrim map using Google Map API on search
-* Messaging between Users
 * User/host Profiles
+* Messaging between Users
 * AWS Upload
 * Parody page of their "Get the latest on our COVID-19 response," titled "Get the latest on our Dragon response"
